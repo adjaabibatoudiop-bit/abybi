@@ -1,0 +1,676 @@
+    /* NAVBAR */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+        scroll-behavior: smooth;
+       
+          
+    }
+
+    body {
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        min-height: 100vh;
+        overflow-x: hidden;
+        background-image: url(https://img.freepik.com/premium-zdjecie/rozowe-tlo_196038-18309.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-attachment: fixed;
+        color: #333;
+    }
+
+    header {
+        display: flex;
+        gap: 1rem;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 20px;
+        background: rgba(255, 255, 255, 0.97);
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 100%;
+        z-index: 1000;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo {
+        color: #2b2829;
+        font-weight: 700;
+        font-size: 2.7em;
+    }
+
+    .logo span {
+        color: #ff4da6;
+        font-size: 1.2em;
+        font-weight: bold;
+    }
+
+    nav {
+        display: flex;
+        align-items: center;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem 1rem;
+        list-style: none;
+    }
+
+    nav a {
+        margin: 0;
+        text-decoration: none;
+        color: rgba(37, 37, 37, 0.986);
+        font-weight: 700;
+        font-size: 1rem;
+    }
+
+    nav a:hover {
+        color: #ff4da6;
+    }
+
+    /* HOME */
+
+    .home {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+        text-align: left;
+        padding: 130px 20px 50px;
+        width: min(80vw, 1400px);
+        margin: 0 auto;
+    }
+
+    .home-text {
+        flex: 1 1 420px;
+        max-width: 700px;
+    }
+
+    .home-img {
+        flex: 0 1 420px;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-right: 0;
+    }
+
+    .home-img img {
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+        object-fit: contain;
+        border-radius: 15%;
+    }
+
+    .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+    }
+
+    .container img {
+        max-width: 1200px;
+        margin: 0;
+
+    }
+
+
+    .home-text h1 {
+        font-size: clamp(2rem, 5vw, 3.2rem);
+        color: #333;
+
+    }
+
+    .home-text h1 span {
+        color: #ff4da6;
+    }
+
+    .home-text h2 {
+        font-size: clamp(1.4rem, 3vw, 2rem);
+        color: #333;
+    }
+
+    .home-text h2 span {
+        color: #ff4da6;
+        font-size: 50px;
+
+    }
+
+    .home-text p {
+        font-size: clamp(1rem, 2vw, 1.3rem);
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+    }
+
+    .home-text .btn {
+        margin-top: 20px;
+        padding: 10px 25px;
+        border: none;
+        background: #ff4da6;
+        color: white;
+        border-radius: 20px;
+        cursor: pointer;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 1.2rem 2.8rem;
+        background: rosybrown;
+        border-radius: 10%;
+        box-shadow: #f1c7d7;
+        font-size: 1.6rem;
+        color: white;
+        font-weight: 1000;
+        transition: 1.5s ease;
+    }
+
+    .btn:hover {
+        box-shadow: #ff9ac4;
+        transform: scale(1.05);
+
+    }
+
+
+    /* A PROPOS */
+    .about-page {
+        background-image: url("images/abybatou.jpg");
+        background-position: right center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-attachment: scroll;
+        min-height: 400vh;
+    }
+
+    .about-page .about,
+    .about-page .skills {
+        background: transparent;
+        border-radius: 0;
+        margin: 0 auto;
+        box-shadow: none;
+    }
+
+    /* SKILLS */
+    .skills,
+    h2 {
+        color: #f1c7d7;
+        font-size: 30px;
+    }
+
+    .skill {
+        margin-bottom: 20px;
+    }
+
+    .skill p {
+        margin-bottom: 5px;
+        font-weight: bold;
+        font-size: 30px;
+    }
+
+    .progress {
+        width: 100%;
+        height: 10px;
+        background: #ddd;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    /* Barre remplie */
+    .progress-bar {
+        height: 100%;
+        border-radius: 10px;
+    }
+
+    /* Niveaux */
+    .html {
+        width: 90%;
+        background: #e44d26;
+    }
+
+    .css {
+        width: 70%;
+        background: #264de4;
+    }
+
+    .algo {
+        width: 50%;
+        background: #ff9800;
+    }
+
+    .reseau {
+        width: 65%;
+        background: #4caf50;
+    }
+
+    .se {
+        width: 60%;
+        background: #9c27b0;
+    }
+
+    .ado {
+        width: 55%;
+        background: #182931;
+    }
+
+    /* PROJECTS */
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+        margin: 30px;
+    }
+
+    .card,
+    .card2,
+    .card3,
+    .card4 {
+        background: white;
+        padding: 15px;
+        border-radius: 15px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        transition: none;
+        overflow: hidden;
+    }
+
+    .card:hover,
+    .card2:hover,
+    .card3:hover,
+    .card4:hover {
+        transform: translateY(-15px);
+    }
+
+    .card img,
+    .card2 img,
+    .card3 img,
+    .card4 img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        display: block;
+        border-radius: 10px;
+        aspect-ratio: 16 / 10;
+    }
+
+    .tags.html {
+        background: #e44d26;
+
+    }
+
+    .tags.css {
+        background: #264de4;
+
+    }
+
+    .tag {
+        display: inline-block;
+        padding: 15px 10px;
+        margin: 15px;
+        border-radius: 10px;
+        font-size: 20px;
+        color: white;
+        font-weight: bold;
+    }
+
+
+    /* CONTACT */
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        max-width: 400px;
+        margin: auto;
+        position: center;
+    }
+
+    .contact h2 {
+        color: #333;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-size: 30px;
+
+    }
+
+    input,
+    select {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border: 2px solid hsl(332, 100%, 75%);
+        border-radius: 5px;
+        color: #555555;
+    }
+
+    input,
+    textarea {
+        padding: 10px;
+        border-radius: 10px;
+        border: none;
+    }
+
+    button {
+        background: hsl(330, 96%, 71%);
+        color: white;
+        padding: 10px;
+        border: none;
+        border-radius: 20px;
+        cursor: pointer;
+    }
+
+    .intro-text {
+        padding-top: 10%;
+        margin-bottom: 10%;
+        font-size: 35px;
+        text-align: left;
+        align-items: left;
+        justify-content: left;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        color: #f1c7d7;
+        line-height: 2.8;
+    }
+
+    .heading span {
+        font-size: 45px;
+        color: hsl(337, 71%, 73%);
+    }
+
+    .heading {
+        font-size: 45px;
+    }
+
+    .cta-text {
+        font-size: 35px;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        color: #f1c7d7;
+    }
+
+    footer {
+        font-size: larger;
+        text-align: left;
+        padding: 15px;
+        color: rgb(44, 43, 43);
+    }
+
+    /* RESEAU SOCIAUX */
+    .social-media {
+        padding: 50;
+        margin: 2rem 0 3rem;
+
+    }
+
+    .social-media a {
+        display: center;
+        align-items: center;
+        background: transparent;
+        border: .2rem solid var color(hsl(327, 60%, 74%));
+        border-radius: 100%;
+        font-size: 3rem;
+        color: hsl(0, 0%, 21%);
+        margin-right: 5rem;
+        margin-left: 10rem;
+        transition: .10s ease;
+
+    }
+
+    .social-media a:hover {
+        color: #ff4da6;
+    }
+
+    /* SECTIONS */
+
+    section {
+        padding: 120px 10%;
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 40px;
+        color: #ff4da6;
+    }
+
+    /* Conteneur principal */
+    .timeline {
+        position: relative;
+        margin: 50px auto;
+        padding: 20px 0;
+        width: 80%;
+    }
+
+    /* ligne verticale */
+    .timeline::before {
+        content: "";
+        position: absolute;
+        left: 50%;
+        width: 5px;
+        height: 85%;
+        background: #333;
+        transform: translateX(-100%);
+        margin-top: 95px;
+    }
+
+    /* Chaque bloc */
+    .timeline-item {
+        position: relative;
+        width: 50%;
+        padding: 20px;
+    }
+
+    /* Alternance gauche / droite */
+    .timeline-item:nth-child(odd) {
+        left: 0;
+    }
+
+    .timeline-item:nth-child(even) {
+        left: 50%;
+    }
+
+    /* Contenu */
+    .timeline-content {
+        background: white;
+        padding: 10px;
+        border-radius: 15px;
+        position: relative;
+        margin-top: 45px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* Points sur la ligne */
+    .timeline-item::before {
+        content: "";
+        position: absolute;
+        top: 20px;
+        width: 15px;
+        height: 15px;
+        background: #ff4d88;
+        border-radius: 50%;
+        border: 3px solid white;
+        z-index: 1;
+        margin-top: 100px;
+
+    }
+
+    /* Position des points */
+    .timeline-item:nth-child(odd)::before {
+        right: -8px;
+    }
+
+    .timeline-item:nth-child(even)::before {
+        left: -8px;
+    }
+
+    /* Date */
+    .date {
+        font-weight: bold;
+        color: #ff4d88;
+    }
+
+    .timeline-item {
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeInUp 0.8s forwards;
+    }
+
+    .timeline-item:nth-child(2) {
+        animation-delay: 0.3s;
+    }
+
+    .timeline-item:nth-child(3) {
+        animation-delay: 0.6s;
+    }
+
+    @keyframes fadeInUp {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @media (max-width: 1100px) {
+        .home {
+            flex-direction: column;
+            text-align: center;
+            align-items: center;
+        }
+
+        .home-text {
+            text-align: center;
+        }
+
+        .home-img {
+            max-width: 340px;
+        }
+    }
+
+    @media (max-width: 900px) {
+        body {
+            width: 100vw;
+            max-width: none;
+        }
+
+        header {
+            width: 100%;
+            padding: 15px 4%;
+        }
+
+        .nav-links {
+            display: none;
+        }
+
+        .hamburger {
+            display: flex;
+        }
+
+        .nav-links.active {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.98);
+            padding: 12px 5%;
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .nav-links.active a {
+            display: block;
+            padding: 8px 0;
+        }
+
+        .home {
+            padding-top: 110px;
+        }
+
+        .home-img {
+            max-width: 280px;
+        }
+    }
+
+    @media (max-width: 768px) {
+
+        /* 1. On passe en colonne pour mettre l'image au-dessus */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            /* Aligne les éléments verticalement */
+            align-items: center;
+            /* Centre horizontalement */
+            text-align: center;
+            /* Centre le texte */
+            padding-top: 20px;
+        }
+
+        /* 2. On rend l'image ronde et on gère sa taille */
+        .img-box {
+            width: 150px;
+            /* Ajuste la taille selon ton goût */
+            height: 150px;
+            /* Doit être identique à la largeur */
+            border-radius: 50%;
+            /* Rend l'image parfaitement ronde */
+            object-fit: cover;
+            /* Évite que l'image soit déformée */
+            margin-bottom: 20px;
+            /* Espace entre l'image et le texte */
+            order: -1;
+            /* Force l'image à se placer en premier (en haut) */
+        }
+
+        /* Optionnel : Ajuster la taille du texte pour mobile */
+        .home-text {
+            font-size: 1.5rem;
+        }
+    }
+
+    /* Style de base (Ordinateur) */
+    .hamburger {
+        display: none;
+        /* Caché par défaut */
+        cursor: pointer;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .hamburger span {
+        display: block;
+        width: 30px;
+        height: 3px;
+        background-color: #333;
+        /* Ou rose comme ton thème */
+        border-radius: 5px;
+        opacity: 0.3s;
+    }
+
+    /* Version Mobile */
+    @media (max-width: 768px) {
+        .hamburger {
+            display: flex;
+            /* On l'affiche sur mobile */
+        }
+
+        .nav-links {
+            display: none;
+            /* On cache les liens par défaut */
+            flex-direction: column;
+            position: absolute;
+            top: 60px;
+            /* Ajuste selon la hauteur de ta nav */
+            right: 0;
+            background-color: white;
+            width: 100%;
+            text-align: center;
+        }
+
+        /* Classe qui sera ajoutée en JavaScript pour montrer le menu */
+        .nav-links.active {
+            display: flex;
+        }
+    }
